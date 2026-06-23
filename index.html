@@ -23,10 +23,10 @@
             <h1 class="lg:text-4xl text-xl text-black font-bold">YUMMY</h1>
             <!-- links -->
             <div class="flex ml-3 lg:text-lg text-black font-medium lg:gap-5 gap-2 text-center">
-                <a href="">Home</a>
+                <a href="#hero">Home</a>
                 <a href="">About</a>
-                <a href="">Menu</a>
-                <a href="">Contact</a>
+                <a href="#main menu">Menu</a>
+                <a href="#contact">Contact</a>
             </div>
             <!-- logo -->
             <img class="w-30 h-30 " src="./image/ChatGPT Image Jun 21, 2026, 03_19_35 PM.png">
@@ -35,7 +35,7 @@
     </div>
     <!-- hero section -->
     <div
-        class="bg-[url(/image/food.png)] bg-contain md:bg-cover lg:h-screen h-100  text-white flex justify-center items-center pt-10 ">
+       id="hero" class="hero bg-[url(/image/food.png)] bg-contain md:bg-cover lg:h-screen h-100  text-white flex justify-center items-center pt-10 ">
 
         <div class="text-center  ">
             <h1 class="lg:text-4xl lg:text-3xl text-2xl font-bold">Taste the Best Food</h1><br>
@@ -55,7 +55,7 @@
 
     </div>
 
-    <div class="main menu">
+    <div class="main menu" id="main menu">
         <div class="lg:grid lg:grid-cols-2  flex flex-col-reverse mt-3 lg:mt-0">
             <div class="">
                 <img src="./image/menu-3-768x863.jpg">
@@ -174,7 +174,7 @@
         </div>
 
         <!-- Contact Details -->
-        <div class="">
+        <div class="contact" id="contact">
             <h3 class="text-xl font-semibold mb-4">Contact Us</h3>
            <div class="text-gray-400">
                 <p>📍 Kochi, Kerala, India</p>
